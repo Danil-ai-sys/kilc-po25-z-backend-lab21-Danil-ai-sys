@@ -1,4 +1,4 @@
-# Audit of my lab 20 API
+# Audit B
 
 Service: live auction (`/lots`, `/lots/{id}/bids`)
 
