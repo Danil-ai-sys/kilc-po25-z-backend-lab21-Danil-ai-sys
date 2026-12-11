@@ -1,17 +1,13 @@
 # Report, lab 21
 
-**Name:**
-**Group:**
+**Name: Danil Sobar**
+**Group: PO 25-Z**
 
 ## Links
 
-- Issue 1:
-- Issue 2:
-- PR for `AUDIT.md`:
-- PR for issue 1:
-- PR for issue 2:
-- Conflict PR (`title-b`):
-
-## Where I got stuck
-
-The one git or GitHub step that took the longest, and how you got past it.
+- Issue 1: https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/issues/1
+- Issue 2: https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/issues/2
+- PR for `AUDIT.md`: https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/pull/3
+- PR for issue 1: https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/pull/4
+- PR for issue 2: https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/pull/5
+- Conflict PR (`title-b`): https://github.com/Danil-ai-sys/kilc-po25-z-backend-lab21-Danil-ai-sys/pull/7
