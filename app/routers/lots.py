@@ -30,9 +30,13 @@ def create_lot(body: LotIn, user: User = Depends(get_current_user), db: Session 
 def list_lots(
     limit: int = Query(20, ge=1, le=100),
     offset: int = Query(0, ge=0),
+    search: str | None = Query(None, min_length=1, max_length=100),
     db: Session = Depends(get_db),
 ):
-    lots = db.scalars(select(Lot).order_by(Lot.id).limit(limit).offset(offset))
+    query = select(Lot).order_by(Lot.id).limit(limit).offset(offset)
+    if search:
+        query = query.where(Lot.title.icontains(search, autoescape=True))
+    lots = db.scalars(query)
     return [lot_out(lot) for lot in lots]
 
 
